@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Security: Content Security Policy to prevent XSS attacks -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.supabase.co; 
+      style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' 
+      https://*.supabase.co wss://*.supabase.co; frame-ancestors 'none';">
+  <!-- Security: Additional security headers -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/favicon.svg" />
+  <title>Zormack Máquinas - Soluções Industriais</title>
+  <meta name="description"
+    content="Zormack Máquinas - Soluções industriais sob medida com engenharia de precisão. Máquinas para indústria." />
+  <meta name="author" content="Zormack Máquinas" />
+
+  <meta property="og:title" content="Zormack Máquinas" />
+  <meta property="og:description"
+    content="Soluções industriais sob medida com engenharia de precisão. Máquinas para indústria." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@zormack" />
+  <meta name="twitter:image" content="/og-image.png" />
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
